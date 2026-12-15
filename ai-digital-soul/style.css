@@ -148,3 +148,8 @@ h1 em, h2 em { color: var(--wine); font-weight: 500; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+
+/* Digital Soul logo in the community signup section */
+.community-logo { display: block; width: 112px; height: 112px; object-fit: contain; margin: 0 0 24px; border-radius: 50%; }
+@media (max-width: 640px) { .community-logo { width: 88px; height: 88px; margin-bottom: 18px; } }
