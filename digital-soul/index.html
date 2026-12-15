@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Digital Soul – digitalni proizvodi, AI promptovi, vodiči, edukacija i kreativni alati.">
+  <meta name="theme-color" content="#351923">
+  <title>Digital Soul | Digitalna biblioteka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Digital Soul početna">
+      <span class="brand-mark">DS</span>
+      <span><strong>DIGITAL SOUL</strong><small>Marijana AI · Umetnost digitalnog stvaranja</small></span>
+    </a>
+    <nav><a href="#kategorije">Kategorije</a><a href="#proizvodi">Proizvodi</a><a href="#besplatno">Besplatni sadržaji</a><a href="https://mindstru.site/">Mindstru</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DIGITALNA BIBLIOTEKA</p>
+        <h1>Ideje pretvaramo u <em>digitalne mogućnosti</em></h1>
+        <p class="hero-text">Istraži digitalne proizvode, AI promptove, praktične vodiče, radne sveske i edukativne materijale za svoj sledeći korak.</p>
+        <a class="button button-light" href="#kategorije">Istraži kategorije <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card art-card-back">IDEJA<br><b>→</b><br>STVARANJE</div>
+        <div class="art-card art-card-front"><span>MARJANA AI</span><strong>CREATE<br>YOUR<br>DIGITAL<br>WORLD</strong><i>AI · DESIGN · IDEAS</i></div>
+        <div class="art-orbit"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kategorije">
+      <div class="section-heading"><div><p class="eyebrow">PRONAĐI SVOJU OBLAST</p><h2>Kategorije</h2></div><p>Jedna oblast može sadržati više podkategorija i neograničen broj proizvoda.</p></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section products-section" id="proizvodi">
+      <div class="section-heading"><div><p class="eyebrow">DIGITALNA PONUDA</p><h2>Proizvodi i vodiči</h2></div><p>Izaberi oblast ili pretraži katalog. Novi proizvodi mogu se dodavati kad god budu spremni.</p></div>
+      <div class="catalog-tools">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Pretraži proizvode..." aria-label="Pretraži proizvode"></label>
+        <div class="filter-row" id="filterRow" aria-label="Filter kategorija"></div>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>Nema proizvoda koji odgovaraju pretrazi.</p>
+    </section>
+
+    <section class="free-section" id="besplatno">
+      <div><p class="eyebrow">POČNI BESPLATNO</p><h2>Prvi korak ne mora da košta</h2><p>Besplatni sadržaji, kratki vodiči i primeri pomoći će ti da upoznaš teme i pronađeš ono što ti je potrebno.</p></div>
+      <div class="free-note"><span>✦</span><strong>Besplatni materijali</strong><small>Ovde ćemo dodavati besplatne sadržaje povezane sa odgovarajućim proizvodima.</small></div>
+    </section>
+
+    <section class="about-section">
+      <div class="about-monogram">AI</div>
+      <div><p class="eyebrow">IZA DIGITAL SOUL</p><h2>Marijana AI – Umetnost digitalnog stvaranja</h2><p>Prostor u kome se susreću tehnologija, kreativnost, znanje i praktične ideje. Cilj je da digitalni alati budu razumljivi i korisni u svakodnevnom radu.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#top">DIGITAL SOUL</a><span>Deo Mindstru digitalnog sveta</span><a href="https://mindstru.site/">mindstru.site</a></footer>
+  <script src="catalog.js"></script>
+</body>
+</html>
