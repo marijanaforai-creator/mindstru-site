@@ -2,18 +2,383 @@
   "brand": "Marijana AI Digital Soul",
   "shopUrl": "https://ko-fi.com/Q5Q0AK0YE/shop",
   "categories": [
-    {"slug":"sabloni","title":"Gotovi šabloni","description":"Praktični predlošci za vizuelni sadržaj, organizaciju i poslovanje.","image":"/assets/catalog/sabloni.webp","alt":"Kreativni predlošci u bordo, krem i zelenim tonovima","topics":["Canva šabloni","Društvene mreže","Prezentacije","Poslovni dokumenti"]},
-    {"slug":"vodici","title":"E-knjige i vodiči","description":"Jasan put od ideje do konkretnog rešenja kroz praktične digitalne vodiče.","image":"/assets/digital-soul-ideja.webp","alt":"Digital Soul vodič i otvorena radna sveska","topics":["Digitalni proizvodi","Marketing","Lični razvoj","Praktični PDF vodiči"]},
-    {"slug":"programi","title":"Edukativni programi","description":"Strukturisani programi u kojima znanje pretvaraš u konkretne korake.","image":"/assets/digital-soul-basic.webp","alt":"Digital Soul BASIC, vodič i radna sveska","topics":["BASIC – Nivo 1","Digitalno poslovanje","Izgradnja sistema","Dalji nivoi u razvoju"]},
-    {"slug":"kursevi","title":"Online kursevi","description":"Učenje sopstvenim tempom, kroz praktične lekcije i primenu novih veština.","image":"/assets/catalog/kursevi.webp","alt":"Online lekcija na laptopu u elegantnom radnom prostoru","topics":["Canva","Veštačka inteligencija","Digitalni marketing","Kreiranje proizvoda"]},
-    {"slug":"promptovi","title":"AI promptovi","description":"Uputstva za veštačku inteligenciju koja pomažu da razviješ ideju, sadržaj ili plan.","image":"/assets/catalog/promptovi.webp","alt":"Laptop sa ilustracijom AI razgovora i karticama","topics":["Kreiranje sadržaja","Poslovanje","Lični razvoj","Organizacija"]},
-    {"slug":"planeri","title":"Planeri i radne sveske","description":"Materijali uz koje lakše organizuješ ciljeve, vreme, zadatke i razvoj ideja.","image":"/assets/catalog/planeri.webp","alt":"Otvoren planer i radna površina sa olovkom","topics":["Poslovni planeri","Dnevne rutine","Radni listovi","Lični razvoj"]},
-    {"slug":"paketi","title":"Paketi proizvoda","description":"Povezani vodiči, šabloni i alati objedinjeni prema jednoj temi.","image":"/assets/catalog/paketi.webp","alt":"Kolekcija usklađenih vodiča i digitalnih materijala","topics":["Početni paketi","Poslovni paketi","Tematske kolekcije","Paketi radnih materijala"]},
-    {"slug":"alati","title":"Digitalni alati","description":"Praktična digitalna rešenja koja pojednostavljuju svakodnevni rad.","image":"/assets/catalog/alati.webp","alt":"Prikaz analitičkog digitalnog alata na laptopu i telefonu","topics":["Aplikacije","Kalkulatori","Organizacija rada","Poslovni sistemi"]},
-    {"slug":"deca-i-teen","title":"Deca i tinejdžeri","description":"Edukativni materijali za učenje, kreativnost, razvijanje veština i samopouzdanje.","image":"/assets/catalog/deca-i-teen.webp","alt":"Pribor za učenje, globus, bojice i radne sveske","topics":["Edukativne igre","Kreativne radne sveske","Emocionalna pismenost","Finansijska pismenost","Materijali za tinejdžere"]},
-    {"slug":"zena-koja-bira-sebe","title":"Žena koja bira sebe","description":"Praktični resursi za ženu koja želi da samostalno gradi svoj život, radi na sebi i razvija svoje ideje.","image":"/assets/catalog/zena-koja-bira-sebe.webp","alt":"Ilustrativna fotografija samostalne žene u radnom prostoru","topics":["Finansijska pismenost","Samopouzdanje","Lični razvoj","Organizacija života","Samostalno poslovanje"]}
+    {
+      "slug": "sabloni",
+      "title": "Gotovi šabloni",
+      "description": "Praktični predlošci za vizuelni sadržaj, organizaciju i poslovanje.",
+      "image": "/assets/catalog/sabloni.webp",
+      "alt": "Kreativni predlošci u bordo, krem i zelenim tonovima",
+      "topics": [
+        "Canva šabloni",
+        "Društvene mreže",
+        "Prezentacije",
+        "Poslovni dokumenti"
+      ]
+    },
+    {
+      "slug": "vodici",
+      "title": "E-knjige i vodiči",
+      "description": "Jasan put od ideje do konkretnog rešenja kroz praktične digitalne vodiče.",
+      "image": "/assets/digital-soul-ideja.webp",
+      "alt": "Digital Soul vodič i otvorena radna sveska",
+      "topics": [
+        "Digitalni proizvodi",
+        "Marketing",
+        "Lični razvoj",
+        "Praktični PDF vodiči"
+      ]
+    },
+    {
+      "slug": "programi",
+      "title": "Edukativni programi",
+      "description": "Strukturisani programi u kojima znanje pretvaraš u konkretne korake.",
+      "image": "/assets/digital-soul-basic.webp",
+      "alt": "Digital Soul BASIC, vodič i radna sveska",
+      "topics": [
+        "BASIC – Nivo 1",
+        "Digitalno poslovanje",
+        "Izgradnja sistema",
+        "Dalji nivoi u razvoju"
+      ]
+    },
+    {
+      "slug": "kursevi",
+      "title": "Online kursevi",
+      "description": "Učenje sopstvenim tempom, kroz praktične lekcije i primenu novih veština.",
+      "image": "/assets/catalog/kursevi.webp",
+      "alt": "Online lekcija na laptopu u elegantnom radnom prostoru",
+      "topics": [
+        "Canva",
+        "Veštačka inteligencija",
+        "Digitalni marketing",
+        "Kreiranje proizvoda"
+      ]
+    },
+    {
+      "slug": "promptovi",
+      "title": "AI promptovi",
+      "description": "Uputstva za veštačku inteligenciju koja pomažu da razviješ ideju, sadržaj ili plan.",
+      "image": "/assets/catalog/promptovi.webp",
+      "alt": "Laptop sa ilustracijom AI razgovora i karticama",
+      "topics": [
+        "Kreiranje sadržaja",
+        "Poslovanje",
+        "Lični razvoj",
+        "Organizacija"
+      ]
+    },
+    {
+      "slug": "planeri",
+      "title": "Planeri i radne sveske",
+      "description": "Materijali uz koje lakše organizuješ ciljeve, vreme, zadatke i razvoj ideja.",
+      "image": "/assets/catalog/planeri.webp",
+      "alt": "Otvoren planer i radna površina sa olovkom",
+      "topics": [
+        "Poslovni planeri",
+        "Dnevne rutine",
+        "Radni listovi",
+        "Lični razvoj"
+      ]
+    },
+    {
+      "slug": "paketi",
+      "title": "Paketi proizvoda",
+      "description": "Povezani vodiči, šabloni i alati objedinjeni prema jednoj temi.",
+      "image": "/assets/catalog/paketi.webp",
+      "alt": "Kolekcija usklađenih vodiča i digitalnih materijala",
+      "topics": [
+        "Početni paketi",
+        "Poslovni paketi",
+        "Tematske kolekcije",
+        "Paketi radnih materijala"
+      ]
+    },
+    {
+      "slug": "alati",
+      "title": "Digitalni alati",
+      "description": "Praktična digitalna rešenja koja pojednostavljuju svakodnevni rad.",
+      "image": "/assets/catalog/alati.webp",
+      "alt": "Prikaz analitičkog digitalnog alata na laptopu i telefonu",
+      "topics": [
+        "Aplikacije",
+        "Kalkulatori",
+        "Organizacija rada",
+        "Poslovni sistemi"
+      ]
+    },
+    {
+      "slug": "deca-i-teen",
+      "title": "Deca i tinejdžeri",
+      "description": "Edukativni materijali za učenje, kreativnost, razvijanje veština i samopouzdanje.",
+      "image": "/assets/catalog/deca-i-teen.webp",
+      "alt": "Pribor za učenje, globus, bojice i radne sveske",
+      "topics": [
+        "Edukativne igre",
+        "Kreativne radne sveske",
+        "Emocionalna pismenost",
+        "Finansijska pismenost",
+        "Materijali za tinejdžere"
+      ]
+    },
+    {
+      "slug": "zena-koja-bira-sebe",
+      "title": "Žena koja bira sebe",
+      "description": "Praktični resursi za ženu koja želi da samostalno gradi svoj život, radi na sebi i razvija svoje ideje.",
+      "image": "/assets/catalog/zena-koja-bira-sebe.webp",
+      "alt": "Ilustrativna fotografija samostalne žene u radnom prostoru",
+      "topics": [
+        "Finansijska pismenost",
+        "Samopouzdanje",
+        "Lični razvoj",
+        "Organizacija života",
+        "Samostalno poslovanje"
+      ]
+    }
   ],
   "products": [
-    {"slug":"digital-soul-basic","title":"Tvoj prvi digitalni proizvod – Digital Soul BASIC","description":"Praktičan vodič i radna sveska od 188 strana sa sedam segmenata, AI promptovima i koracima od ideje do digitalnog proizvoda.","image":"/assets/digital-soul-basic.webp","alt":"Digital Soul BASIC vodič, radna sveska i tablet","format":"PDF · Nivo 1","price":19.9,"currency":"EUR","categoryIds":["programi","vodici","planeri"],"pagePath":"/edukacija/basic/","purchaseUrl":"https://ko-fi.com/s/fdc70ae51f","features":["188 strana","7 edukativnih segmenata","Radne stranice i AI promptovi","Product Card i Starter kit"]}
+    {
+      "slug": "digital-soul-basic",
+      "title": "Tvoj prvi digitalni proizvod – Digital Soul BASIC",
+      "description": "Praktičan vodič i radna sveska od 188 strana sa sedam segmenata, AI promptovima i koracima od ideje do digitalnog proizvoda.",
+      "image": "/assets/digital-soul-basic.webp",
+      "alt": "Digital Soul BASIC vodič, radna sveska i tablet",
+      "format": "PDF · Nivo 1",
+      "price": 19.9,
+      "currency": "EUR",
+      "categoryIds": [
+        "programi",
+        "vodici",
+        "planeri"
+      ],
+      "pagePath": "/edukacija/basic/",
+      "purchaseUrl": "https://ko-fi.com/s/fdc70ae51f",
+      "features": [
+        "188 strana",
+        "7 edukativnih segmenata",
+        "Radne stranice i AI promptovi",
+        "Product Card i Starter kit"
+      ]
+    },
+    {
+      "slug": "10-ai-promptova-zdrav-ljubavni-odnos",
+      "title": "10 AI promptova za zdrav ljubavni odnos",
+      "shortTitle": "10 promptova – početni nivo",
+      "description": "Kratak praktičan vodič za prve korake u samorefleksiji, razumevanju potreba i pokretanju iskrenih razgovora.",
+      "image": "/assets/odnosi/promptovi-10.webp",
+      "alt": "Ilustrativna fotografija zatvorene sveske, olovke i keramičkih srca",
+      "format": "PDF · Početni nivo",
+      "price": 4,
+      "currency": "EUR",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe",
+        "vodici"
+      ],
+      "collectionIds": [
+        "zdrav-ljubavni-odnos"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/b4b0486924",
+      "features": [
+        "10 praktičnih AI promptova",
+        "Teme upoznavanja sebe, zdravih odnosa, ljubavnih jezika i svakodnevnih rituala",
+        "Spremno za kopiranje u AI alat"
+      ],
+      "educationalNote": true
+    },
+    {
+      "slug": "30-ai-promptova-zdrav-ljubavni-odnos",
+      "title": "30 AI promptova za zdrav ljubavni odnos",
+      "shortTitle": "30 promptova – srednji nivo",
+      "description": "Vodič za rad na sebi i partnerstvu, uz pitanja o komunikaciji, granicama, nesporazumima i poverenju.",
+      "image": "/assets/odnosi/promptovi-30.webp",
+      "alt": "Ilustrativna fotografija otvorene sveske i dve šoljice kafe",
+      "format": "PDF · Srednji nivo",
+      "price": 9,
+      "currency": "EUR",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe",
+        "vodici"
+      ],
+      "collectionIds": [
+        "zdrav-ljubavni-odnos"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/21204b2e9a",
+      "features": [
+        "30 strukturiranih AI promptova",
+        "Teme komunikacije, granica, konflikata i poverenja",
+        "PDF za preuzimanje i korišćenje nakon kupovine"
+      ],
+      "educationalNote": true
+    },
+    {
+      "slug": "40-ai-promptova-zdrav-ljubavni-odnos",
+      "title": "40 AI promptova za zdrav ljubavni odnos",
+      "shortTitle": "40 promptova – napredni nivo",
+      "description": "Proširena kolekcija podsticaja za promišljanje o sebi, partnerstvu i iskrenijim razgovorima.",
+      "image": "/assets/odnosi/promptovi-40.webp",
+      "alt": "Ilustrativna fotografija osobe koja piše u radnu svesku",
+      "format": "PDF · Napredni nivo",
+      "price": 12,
+      "currency": "EUR",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe",
+        "vodici"
+      ],
+      "collectionIds": [
+        "zdrav-ljubavni-odnos"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/1d5b2300ee",
+      "features": [
+        "40 strukturiranih i praktičnih AI promptova",
+        "Podrška radu na sebi i promišljanju o poverenju i bliskosti",
+        "Digitalni PDF spreman za upotrebu"
+      ],
+      "educationalNote": true
+    },
+    {
+      "slug": "80-ai-promptova-zdrav-ljubavni-odnos",
+      "title": "80 AI promptova za zdrav ljubavni odnos – ceo paket",
+      "shortTitle": "80 promptova – ceo paket",
+      "description": "Sva tri nivoa u jednom PDF vodiču: kolekcije od 10, 30 i 40 promptova, ukupno 80.",
+      "image": "/assets/odnosi/promptovi-80.webp",
+      "alt": "Ilustrativna fotografija usklađenih svesaka i tableta sa motivom srca",
+      "format": "PDF · Ceo paket",
+      "price": 19,
+      "currency": "EUR",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe",
+        "vodici",
+        "paketi"
+      ],
+      "collectionIds": [
+        "zdrav-ljubavni-odnos"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/4951ec3277",
+      "features": [
+        "80 strukturiranih AI promptova",
+        "Objedinjeni početni, srednji i napredni nivo: 10 + 30 + 40",
+        "Rad na sebi, komunikacija, granice, poverenje i bliskost"
+      ],
+      "educationalNote": true
+    },
+    {
+      "slug": "zdrav-ljubavni-odnos-besplatni-pocetni",
+      "title": "AI promptovi za zdrav ljubavni odnos – besplatan početni uzorak",
+      "shortTitle": "Besplatan početni uzorak",
+      "description": "Tri gotova prompta za razmišljanje o sopstvenim željama, ljubavnim jezicima i aktivnom slušanju, uz dodatni radni materijal.",
+      "image": "/assets/odnosi/uzorak-pocetni.webp",
+      "alt": "Ilustrativna fotografija krem kartice, ruže i olovke",
+      "format": "PDF · Besplatan uzorak",
+      "price": 0,
+      "currency": "EUR",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe"
+      ],
+      "collectionIds": [
+        "zdrav-ljubavni-odnos"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/ef418a87c2",
+      "features": [
+        "3 gotova prompta",
+        "Brza provera veze – bonus radni materijal",
+        "Upoznavanje sa početnim nivoom od 10 promptova"
+      ],
+      "educationalNote": true
+    },
+    {
+      "slug": "zdrav-ljubavni-odnos-besplatni-srednji",
+      "title": "AI promptovi za zdrav ljubavni odnos – besplatan srednji uzorak",
+      "shortTitle": "Besplatan srednji uzorak",
+      "description": "Tri prompta o ja-porukama, granicama i razgovoru posle svađe, uz radni list. Na Ko-fi je moguće izabrati dobrovoljni iznos.",
+      "image": "/assets/odnosi/uzorak-srednji.webp",
+      "alt": "Ilustrativna fotografija dve kartice na zelenoj tkanini",
+      "format": "PDF · Besplatan uzorak",
+      "price": 0,
+      "currency": "EUR",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe"
+      ],
+      "collectionIds": [
+        "zdrav-ljubavni-odnos"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/426ec5ae5b",
+      "features": [
+        "3 gotova prompta",
+        "Radni list za ja-poruke sa primerom i vežbom",
+        "Upoznavanje sa srednjim nivoom od 30 promptova"
+      ],
+      "educationalNote": true,
+      "priceMode": "pay-what-you-want"
+    },
+    {
+      "slug": "zdrav-ljubavni-odnos-besplatni-napredni",
+      "title": "AI promptovi za zdrav ljubavni odnos – besplatan napredni uzorak",
+      "shortTitle": "Besplatan napredni uzorak",
+      "description": "Uzorak naprednog nivoa sa tri gotova prompta i radnim materijalom o komunikaciji.",
+      "image": "/assets/odnosi/uzorak-napredni.webp",
+      "alt": "Ilustrativna fotografija male otvorene sveske i dve šoljice",
+      "format": "PDF · Besplatan uzorak",
+      "price": 0,
+      "currency": "EUR",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe"
+      ],
+      "collectionIds": [
+        "zdrav-ljubavni-odnos"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/f40d746501",
+      "features": [
+        "3 gotova prompta",
+        "Radni materijal za ja-poruke",
+        "Upoznavanje sa nivoom od 40 promptova"
+      ],
+      "educationalNote": true
+    },
+    {
+      "slug": "zdrav-ljubavni-odnos-besplatni-paket",
+      "title": "AI promptovi za zdrav ljubavni odnos – besplatan uzorak celog paketa",
+      "shortTitle": "Besplatan uzorak celog paketa",
+      "description": "Tri gotova prompta, pregled tema kompletnog paketa i sedmodnevni mini plan za isprobavanje.",
+      "image": "/assets/odnosi/uzorak-paket.webp",
+      "alt": "Ilustrativna fotografija složenih krem kartica vezanih zelenom trakom",
+      "format": "PDF · Besplatan uzorak",
+      "price": 0,
+      "currency": "EUR",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe"
+      ],
+      "collectionIds": [
+        "zdrav-ljubavni-odnos"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/a5012badb5",
+      "features": [
+        "3 gotova prompta za proveru odnosa, pauzu u svađi i vežbu razgovora",
+        "Pregled kompletnog paketa od 80 promptova",
+        "7-dnevni mini plan"
+      ],
+      "educationalNote": true
+    }
+  ],
+  "collections": [
+    {
+      "slug": "zdrav-ljubavni-odnos",
+      "title": "AI promptovi za zdrav ljubavni odnos",
+      "description": "Kolekcija praktičnih PDF vodiča za samorefleksiju, bolju komunikaciju, razumevanje i zdrave granice u odnosima.",
+      "image": "/assets/odnosi/kolekcija.webp",
+      "alt": "Ilustrativni prikaz zajedničkog razgovora uz otvorenu svesku i dve šoljice",
+      "categoryIds": [
+        "promptovi",
+        "zena-koja-bira-sebe",
+        "paketi"
+      ],
+      "blogPath": "/blog/ai-promptovi-zdrav-ljubavni-odnos/"
+    }
   ]
 }

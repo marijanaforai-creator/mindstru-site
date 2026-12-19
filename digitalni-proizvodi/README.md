@@ -31,3 +31,7 @@ Primer unosa (zameni sve vrednosti stvarnim podacima):
 
 Proizvod se prikazuje jednom na listi svih proizvoda i u svakoj kategoriji iz `categoryIds`.
 Kategorije bez proizvoda jasno prikazuju status „U pripremi”; ne indeksiraju se dok generator ne dobije makar jedan proizvod u njima. Ne objavljuj plaćene PDF-ove ili privatne fajlove u javnom repozitorijumu.
+
+## Tematske kolekcije
+
+Opcionalna lista `collections` u catalog.json definiše stranice koje okupljaju više proizvoda. Kolekcija ima slug, naslov, opis, putanju do slike, ID-jeve kategorija i opcionalnu vezu ka blog tekstu. Proizvodi se povezuju preko polja `collectionIds`. Generator automatski deli kolekciju na plaćene proizvode i besplatne uzorke. Oznaka `priceMode: "pay-what-you-want"` predstavlja besplatni uzorak sa opcijom dobrovoljnog iznosa.
