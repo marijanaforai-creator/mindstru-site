@@ -1,0 +1,43 @@
+.about-page{--wine:#721d35;--wine-dark:#52172a;--gold:#b79561;--paper:#faf7f2;--cream:#f3eee6;--sage:#e4ebe0;--ink:#302824;--muted:#514b46}
+.about-page main{overflow:hidden}
+.about-intro{background:linear-gradient(130deg,#faf7f2 30%,#f0e5dc);border-bottom:1px solid var(--line)}
+.about-hero{padding:55px 0 78px;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(35px,6vw,88px);align-items:center}
+.about-hero h1{max-width:640px;line-height:1.08;margin-bottom:16px;letter-spacing:-.04em}
+.about-hero h1 span{color:var(--wine);display:inline-block}
+.about-subtitle{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.15rem,2.2vw,1.72rem);color:var(--wine);line-height:1.38;margin:0 0 24px}
+.about-hero-copy>p:not(.eyebrow,.about-subtitle){max-width:600px}
+.about-hero-copy .btn{margin-top:10px}
+.portrait-frame,.life-frame,.mission-logo{margin:0;min-width:0}
+.portrait-frame{position:relative;isolation:isolate;padding:9px;border:1px solid #b79561;background:#fffcf7;box-shadow:14px 16px 0 #721d3514;border-radius:52% 52% 9px 9px / 46% 46% 9px 9px}
+.portrait-frame img{border-radius:inherit;width:100%;aspect-ratio:1;object-fit:cover}
+.about-story{padding:80px 0;background:var(--paper)}
+.story-opening{max-width:850px;margin-bottom:34px}
+.story-opening h2{margin-bottom:10px}
+.chapters{border-top:1px solid #ddcfc1}
+.chapter{display:grid;grid-template-columns:minmax(140px, .33fr) minmax(0,1fr);gap:clamp(25px,5vw,72px);padding:38px 0;border-bottom:1px solid #ddcfc1}
+.chapter-label{color:var(--wine);font-weight:700;font-size:.88rem;letter-spacing:.05em;padding-top:8px}
+.chapter h3{font-size:clamp(1.5rem,2.6vw,2.25rem);margin-bottom:16px}
+.chapter p{max-width:800px;line-height:1.78}
+.chapter p:last-child{margin-bottom:0}
+.about-philosophy{padding:75px 0;background:var(--sage)}
+.philosophy-grid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1fr);align-items:center;gap:clamp(32px,7vw,90px)}
+.life-frame{border-radius:10px;overflow:hidden;border:1px solid #86967a;box-shadow:12px 12px 0 #899a7e36}
+.life-frame img{width:100%;height:auto;object-fit:cover}
+.about-signature{font:italic 2rem 'Playfair Display',Georgia,serif;color:var(--wine);margin-top:22px}
+.about-manifesto{padding:62px 0;background:var(--wine);color:#fff8ef;text-align:center}
+.about-manifesto blockquote{max-width:920px;margin:0 auto 20px;font:600 clamp(2rem,4.5vw,3.6rem)/1.22 'Playfair Display',Georgia,serif;letter-spacing:-.025em}
+.about-manifesto p{max-width:690px;margin:0 auto 22px;font-size:clamp(1rem,1.8vw,1.2rem);color:#fff1e6}
+.about-manifesto span{color:#eed2a6;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.25rem}
+.about-mission{padding:85px 0;background:var(--paper)}
+.mission-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.68fr);gap:clamp(35px,7vw,84px);align-items:center}
+.mission-logo{max-width:480px;justify-self:center;box-shadow:0 15px 35px #6640251a;border-radius:10px;overflow:hidden}
+.mission-logo img{width:100%;height:auto}
+.values-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:46px;border-block:1px solid var(--line)}
+.values-grid article{padding:24px 21px}
+.values-grid article+article{border-left:1px solid var(--line)}
+.values-grid h3{font-size:1.28rem;margin-bottom:10px}
+.values-grid p{margin:0;font-size:.94rem;color:var(--muted)}
+.about-next{padding:60px 0;text-align:center;background:#f2e7dc;border-top:1px solid var(--line)}
+.about-next .actions{justify-content:center;margin-top:23px}
+@media(max-width:850px){.about-hero,.philosophy-grid,.mission-grid{grid-template-columns:1fr;gap:30px}.about-hero{padding:36px 0 53px}.portrait-frame{max-width:540px;width:100%;justify-self:center}.life-frame{max-width:470px;width:100%;justify-self:center}.about-philosophy,.about-mission,.about-story{padding:48px 0}.mission-logo{max-width:410px}.chapter{grid-template-columns:1fr;gap:8px;padding:25px 0}.chapter-label{padding-top:0}.values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.values-grid article:nth-child(3){border-left:0}.values-grid article:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:520px){.about-hero h1{font-size:2.7rem}.about-hero .btn{width:100%}.portrait-frame{box-shadow:6px 8px 0 #721d3514}.life-frame{box-shadow:6px 8px 0 #899a7e36}.values-grid{grid-template-columns:1fr}.values-grid article+article{border-top:1px solid var(--line);border-left:0}.values-grid article{padding:18px 0}.about-manifesto{padding:45px 0}.about-next{padding:42px 0}}
