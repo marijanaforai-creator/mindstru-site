@@ -137,6 +137,32 @@
   ],
   "products": [
     {
+      "slug": "canva-pro-vodic",
+      "title": "Kompletan vodič za kreatore i preduzetnike – praktična upotreba alata Canva Pro",
+      "shortTitle": "Kompletan vodič za rad uz Canva Pro",
+      "description": "Praktični vodič na srpskom jeziku za vizuelni identitet, šablone, društvene mreže i digitalne proizvode.",
+      "image": "/assets/vodic-kreativni-studio.webp",
+      "alt": "Ilustrativni prikaz digitalnog vodiča sa zelenom naslovnicom u tirkiznom kreativnom studiju",
+      "imageFit": "contain",
+      "format": "PDF · 14 strana · 20 poglavlja",
+      "price": 9.9,
+      "currency": "EUR",
+      "categoryIds": [
+        "vodici"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/d6e74cbf30",
+      "features": [
+        "14 strana u PDF formatu i 20 tematskih poglavlja na srpskom jeziku",
+        "Vizuelni identitet brenda i biblioteka osnovnih šablona",
+        "Planiranje objava, karusela, priča i kratkih video-formata",
+        "Oblikovanje PDF vodiča, radnih svezaka i besplatnih edukativnih materijala",
+        "Završna kontrolna lista za proveru sadržaja pre objavljivanja ili prodaje"
+      ],
+      "note": "Nezavisni edukativni vodič. Nije zvanična publikacija kompanije Canva. Pretplata na Canva Pro nije uključena. Promotivni vizual je ilustrativan; prikazane unutrašnje stranice nisu stvarni snimci stranica PDF-a.",
+      "blogPath": "/blog/sistem-kreiranja-sadrzaja/",
+      "video": null
+    },
+    {
       "slug": "digital-soul-basic",
       "title": "Tvoj prvi digitalni proizvod – Digital Soul BASIC",
       "description": "Praktičan vodič i radna sveska od 188 strana sa sedam segmenata, AI promptovima i koracima od ideje do digitalnog proizvoda.",
