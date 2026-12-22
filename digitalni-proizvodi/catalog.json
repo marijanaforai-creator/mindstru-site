@@ -161,6 +161,30 @@
       "note": "Digitalni PDF; fizička knjiga i tablet sa slike nisu uključeni. Nezavisni edukativni vodič, bez povezanosti sa kompanijom Canva."
     },
     {
+      "slug": "canva-advanced-vodic",
+      "title": "Canva ADVANCED – Napredni vodič | Nivo 2",
+      "shortTitle": "Canva ADVANCED – Napredni vodič",
+      "description": "Nadogradi osnovne veštine kroz 35 lekcija i sedmodnevni plan vežbi za samostalno kreiranje multimedijalnog sadržaja.",
+      "image": "/assets/catalog/canva-advanced-vodic.webp",
+      "alt": "Nova naslovnica Canva ADVANCED vodiča u ljubičastim, plavim i zlatnim tonovima sa kreativnim radnim prostorom",
+      "imageFit": "contain",
+      "format": "PDF · 16 strana · 35 lekcija",
+      "price": 7.9,
+      "currency": "EUR",
+      "categoryIds": [
+        "vodici"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/50d2fe4bf5",
+      "features": [
+        "35 naprednih lekcija na srpskom jeziku",
+        "Okviri, mreže, slojevi, prečice i formati za izvoz",
+        "Grafikoni, interaktivni PDF dokumenti i saradnja",
+        "Video, prezentacije i izrada jednostavnih veb-stranica",
+        "Sedmodnevni plan praktičnih vežbi i korisni linkovi"
+      ],
+      "note": "Digitalni PDF. Nezavisni edukativni vodič. Pretplata na Canva Pro nije uključena."
+    },
+    {
       "slug": "ritual-novih-pocetaka",
       "title": "Ritual novih početaka | 7 pitanja pre nove godine",
       "shortTitle": "Ritual novih početaka",
