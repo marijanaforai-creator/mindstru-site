@@ -185,6 +185,31 @@
       "note": "Digitalni PDF. Nezavisni edukativni vodič. Pretplata na Canva Pro nije uključena."
     },
     {
+      "slug": "canva-kompletan-paket",
+      "title": "CANVA – Kompletan paket | Od početnika do kreatora i preduzetnika",
+      "shortTitle": "Canva – Kompletan paket",
+      "description": "Tri povezana vodiča za Canva veštine, od prvog dizajna do naprednog kreiranja sadržaja i primene u poslovanju. Ukupno 40 strana.",
+      "image": "/assets/catalog/canva-kompletan-paket.webp",
+      "alt": "Ilustrativni prikaz tri Canva vodiča: BASIC, ADVANCED sa novom ljubičasto-zlatnom naslovnicom i Canva Pro za kreatore i preduzetnike",
+      "imageFit": "contain",
+      "format": "ZIP · 3 PDF vodiča · 40 strana",
+      "price": 17.9,
+      "currency": "EUR",
+      "categoryIds": [
+        "vodici",
+        "paketi"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/ce017ed236",
+      "features": [
+        "BASIC: 10 strana, 15 početnih lekcija i praktičan zadatak",
+        "ADVANCED: 16 strana, 35 naprednih lekcija i sedmodnevni plan vežbi",
+        "BUSINESS: 14 strana o brendiranju, sadržaju i digitalnim proizvodima",
+        "Tri zasebna PDF vodiča na srpskom jeziku u ZIP paketu",
+        "Zbirna cena pojedinačnih vodiča 22,70 €; paket 17,90 € – ušteda 4,80 €"
+      ],
+      "note": "Digitalni ZIP paket sadrži tri PDF vodiča. Fizičke knjige sa promotivnog prikaza nisu uključene. Nezavisni edukativni materijal; Canva Pro pretplata nije uključena."
+    },
+    {
       "slug": "ritual-novih-pocetaka",
       "title": "Ritual novih početaka | 7 pitanja pre nove godine",
       "shortTitle": "Ritual novih početaka",
