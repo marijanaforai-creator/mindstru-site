@@ -137,6 +137,32 @@
   ],
   "products": [
     {
+      "slug": "ritual-novih-pocetaka",
+      "title": "Ritual novih početaka | 7 pitanja pre nove godine",
+      "shortTitle": "Ritual novih početaka",
+      "description": "Besplatna radna sveska za zatvaranje starog poglavlja, samorefleksiju i postavljanje tri nove namere.",
+      "image": "/assets/catalog/ritual-novih-pocetaka.webp",
+      "alt": "Ilustrativni mockup smaragdne radne sveske Ritual novih početaka sa zlatnim detaljima i otvorenim stranicama",
+      "imageFit": "contain",
+      "format": "PDF · 5 strana · Besplatno",
+      "price": 0,
+      "currency": "EUR",
+      "categoryIds": [
+        "vodici",
+        "planeri",
+        "zena-koja-bira-sebe"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/1a46bb045c",
+      "features": [
+        "Ritual zatvaranja starog poglavlja",
+        "Sedam pitanja za samorefleksiju i prostor za odgovore",
+        "Tri najvažnije namere i plan prvih koraka",
+        "PDF na srpskom jeziku, A4 format za štampanje",
+        "Poveznica ka vodiču 100 želja za Novu godinu"
+      ],
+      "note": "Digitalni PDF. Promotivni vizual je ilustrativan; fizička sveska se ne isporučuje."
+    },
+    {
       "slug": "100-zelja-za-novu-godinu",
       "title": "100 želja za Novu godinu | Master vodič za manifestaciju",
       "shortTitle": "100 želja za Novu godinu",
