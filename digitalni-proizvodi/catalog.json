@@ -137,6 +137,30 @@
   ],
   "products": [
     {
+      "slug": "canva-basic-vodic",
+      "title": "Canva BASIC – Vodič za početnike | Nivo 1",
+      "shortTitle": "Canva BASIC – Vodič za početnike",
+      "description": "Nauči da samostalno napraviš prvi dizajn u Canvi uz 15 praktičnih lekcija na srpskom jeziku.",
+      "image": "/assets/catalog/canva-basic-vodic.webp",
+      "alt": "Ilustrativni mockup Canva BASIC vodiča sa mint i ljubičastom naslovnicom na knjizi i tabletu",
+      "imageFit": "contain",
+      "format": "PDF · 10 strana · 15 lekcija",
+      "price": 4.9,
+      "currency": "EUR",
+      "categoryIds": [
+        "vodici"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/f0e1ab71d3",
+      "features": [
+        "15 lekcija za početnike, od otvaranja naloga do prvog dizajna",
+        "Razlika između besplatnog i plaćenog plana, organizacija projekata i rad sa šablonima",
+        "Dimenzije, fotografije, elementi, oblici i poravnanje",
+        "Praktičan zadatak za izradu prve Instagram objave",
+        "PDF na srpskom jeziku, sa korisnim linkovima za nastavak učenja"
+      ],
+      "note": "Digitalni PDF; fizička knjiga i tablet sa slike nisu uključeni. Nezavisni edukativni vodič, bez povezanosti sa kompanijom Canva."
+    },
+    {
       "slug": "ritual-novih-pocetaka",
       "title": "Ritual novih početaka | 7 pitanja pre nove godine",
       "shortTitle": "Ritual novih početaka",
