@@ -137,6 +137,32 @@
   ],
   "products": [
     {
+      "slug": "100-zelja-za-novu-godinu",
+      "title": "100 želja za Novu godinu | Master vodič za manifestaciju",
+      "shortTitle": "100 želja za Novu godinu",
+      "description": "Prednovogodišnji ritual za samorefleksiju, svesno postavljanje namera i zapisivanje 100 želja kroz pet životnih oblasti.",
+      "image": "/assets/catalog/100-zelja-za-novu-godinu.webp",
+      "alt": "Ilustrativni novogodišnji mockup vodiča 100 želja za Novu godinu u zelenim i zlatnim tonovima",
+      "imageFit": "contain",
+      "format": "PDF · 8 strana · Master edicija",
+      "price": 4.9,
+      "currency": "EUR",
+      "categoryIds": [
+        "vodici",
+        "planeri",
+        "zena-koja-bira-sebe"
+      ],
+      "purchaseUrl": "https://ko-fi.com/s/45368897ca",
+      "features": [
+        "Pet zlatnih pravila pisanja želja i alhemija reči",
+        "Prostor za zapisivanje 100 ličnih namera kroz pet životnih oblasti",
+        "Unutrašnji mir, ljubav i odnosi, finansije, posao i kreativnost, zdravlje i radost",
+        "Završni ritual manifestacije i radne stranice za štampanje",
+        "PDF na srpskom jeziku koji možeš koristiti svake naredne godine"
+      ],
+      "note": "Digitalni proizvod, fizička knjiga se ne isporučuje. Promotivni vizual je ilustrativan. Vodič je namenjen samorefleksiji i planiranju; ne garantuje ostvarenje želja."
+    },
+    {
       "slug": "canva-pro-vodic",
       "title": "Kompletan vodič za kreatore i preduzetnike – praktična upotreba alata Canva Pro",
       "shortTitle": "Kompletan vodič za rad uz Canva Pro",
